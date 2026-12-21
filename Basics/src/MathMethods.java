@@ -15,6 +15,6 @@ public class MathMethods {
 //        this will return 1 to 100 random number
 //        Math.random() returns a double. To get Int you need cast with (int)
         int random = (int) (Math.random() * 101);
-        System.out.println(random);
+        System.out.println("Random Integers: " + random);
     }
 }
