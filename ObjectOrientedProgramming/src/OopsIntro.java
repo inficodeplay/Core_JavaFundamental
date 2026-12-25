@@ -1,5 +1,3 @@
-import com.sun.tools.javac.Main;
-
 public class OopsIntro{
 
     // Variable declared inside a class are called "attributes" or "fields"
