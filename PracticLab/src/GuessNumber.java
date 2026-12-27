@@ -31,7 +31,7 @@ public class GuessNumber {
 
 //        GuessNumber myObj = new GuessNumber();
 //        myObj.play();
-
+        System.out.println("Guess Number between 1 - 200");
         play();
     }
 }
