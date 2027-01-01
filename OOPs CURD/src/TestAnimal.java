@@ -33,7 +33,7 @@ class Dog extends Animal{
 
 
 
-public class Test{
+public class TestAnimal{
     public static void main(String[] args){
 
         Dog dog = new Dog();
