@@ -2,7 +2,9 @@ package inheritance;
 
 class Bogatti extends Car{
     private int year = 2027;
-
+    void horn(){
+        System.out.println("PEee..");
+    }
 
 }
 
