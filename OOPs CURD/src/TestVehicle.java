@@ -1,4 +1,3 @@
-import com.sun.security.jgss.GSSUtil;
 
 class Car extends Vehicle{
     private String name;
